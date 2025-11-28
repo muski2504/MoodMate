@@ -1,0 +1,5 @@
+from datetime import datetime
+
+with open("mood_log.txt", "a") as f:
+    f.write(f"--- {datetime.now()} ---\n")
+    f.write(f"Mood: {mood}\nJournal: {journal}\nUser: {user_input}\nAI: {reply}\n\n")
